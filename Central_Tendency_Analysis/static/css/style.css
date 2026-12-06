@@ -1,0 +1,2127 @@
+
+/* ==============================
+   GLOBAL STYLING
+============================== */
+
+/* Applies consistent spacing and box sizing to every element. */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Sets the website's default font, page background, and text colour. */
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f8fc;
+    color: #10213d;
+}
+
+/* Removes the default underline from links. */
+a {
+    text-decoration: none;
+}
+
+
+/* ==============================
+   NAVIGATION BAR
+============================== */
+
+/* Styles the top navigation bar, including its background, spacing, and alignment. */
+.navbar {
+    background: #05294d;
+    color: white;
+    min-height: 76px;
+    padding: 12px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Arranges and styles the website logo and its text. */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    line-height: 1.3;
+}
+
+/* Controls the colour and size of the logo icon. */
+.logo-icon {
+    color: #54d6cf;
+    font-size: 39px;
+}
+
+/* Arranges the navigation links in a horizontal row. */
+.navbar nav {
+    display: flex;
+    gap: 30px;
+}
+
+/* Styles each navigation link. */
+.nav-link {
+    color: white;
+    font-size: 14px;
+    padding: 8px 0;
+}
+
+/* Highlights the first navigation link as the active link. */
+.nav-link:first-child {
+    color: #58e3dc;
+    border-bottom: 2px solid #58e3dc;
+}
+
+
+/* ==============================
+   HOME HERO SECTION
+============================== */
+
+/* Styles the main introductory banner on the Home page. */
+.hero {
+    min-height: 390px;
+    padding: 55px 6%;
+    background: linear-gradient(
+        110deg,
+        #ffffff,
+        #e7f2ff
+    );
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 35px;
+}
+
+/* Controls the width of the Home page introductory text. */
+.hero-content {
+    max-width: 520px;
+}
+
+/* Styles the main heading in the Home page banner. */
+.hero-content h1 {
+    font-size: 36px;
+    line-height: 1.15;
+    color: #10213d;
+    margin-bottom: 12px;
+}
+
+/* Styles the smaller heading below the main Home page heading. */
+.hero-content h3 {
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+/* Styles the descriptive paragraph in the Home page banner. */
+.hero-content p {
+    font-size: 14px;
+    line-height: 1.7;
+    color: #40516b;
+    max-width: 450px;
+    margin-bottom: 23px;
+}
+
+/* Arranges the Home page action buttons. */
+.hero-buttons {
+    display: flex;
+    gap: 12px;
+}
+
+.btn-primary,
+/* Styles the secondary outlined action button. */
+.btn-outline {
+    display: inline-block;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/* Styles the main filled action button. */
+.btn-primary {
+    background: #078b91;
+    color: white;
+}
+
+/* Changes the primary button appearance when the pointer is over it. */
+.btn-primary:hover {
+    background: #056d73;
+}
+
+/* Styles the secondary outlined action button. */
+.btn-outline {
+    color: #07558d;
+    border: 1px solid #07558d;
+    background: white;
+}
+
+/* Changes the outline button appearance on hover. */
+.btn-outline:hover {
+    background: #e0f0ff;
+}
+
+
+/* ==============================
+   CALCULATOR ILLUSTRATION
+============================== */
+
+/* Creates the decorative illustration area in the Home page banner. */
+.hero-illustration {
+    width: 400px;
+    height: 260px;
+    position: relative;
+    background: #dcecff;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Positions the decorative bar chart inside the Home page illustration. */
+.chart {
+    height: 180px;
+    display: flex;
+    align-items: end;
+    gap: 12px;
+    position: absolute;
+    right: 30px;
+    top: 25px;
+}
+
+/* Sets the common shape and shadow of each decorative chart bar. */
+.bar {
+    width: 32px;
+    border-radius: 7px 7px 0 0;
+    box-shadow: 0 4px 10px #9ab6d0;
+}
+
+/* Sets the height and colour of the first decorative chart bar. */
+.bar1 {
+    height: 65px;
+    background: #13b7b0;
+}
+
+/* Sets the height and colour of the second decorative chart bar. */
+.bar2 {
+    height: 100px;
+    background: #1594c2;
+}
+
+/* Sets the height and colour of the third decorative chart bar. */
+.bar3 {
+    height: 135px;
+    background: #f5b13c;
+}
+
+/* Sets the height and colour of the fourth decorative chart bar. */
+.bar4 {
+    height: 165px;
+    background: #ed9231;
+}
+
+/* Sets the height and colour of the fifth decorative chart bar. */
+.bar5 {
+    height: 190px;
+    background: #0874a8;
+}
+
+/* Styles and positions the decorative calculator in the Home page illustration. */
+.calculator {
+    position: absolute;
+    bottom: 10px;
+    left: 45px;
+    width: 105px;
+    background: #163c60;
+    padding: 12px;
+    border-radius: 12px;
+    box-shadow: 0 8px 15px #8daac8;
+}
+
+/* Styles the screen of the decorative calculator. */
+.calculator-screen {
+    height: 35px;
+    background: #c4e5ed;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+/* Arranges the decorative calculator buttons in a grid. */
+.calculator-buttons {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 5px;
+}
+
+/* Styles each decorative calculator button. */
+.calculator-buttons span {
+    background: #eaf3fb;
+    padding: 7px;
+    text-align: center;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+/* Positions and styles the decorative curve symbol in the illustration. */
+.curve {
+    position: absolute;
+    bottom: 5px;
+    right: 95px;
+    font-size: 90px;
+    color: #1266a5;
+}
+
+
+/* ==============================
+   FEATURE SECTION
+============================== */
+
+/* Arranges the feature cards below the Home page banner. */
+.features {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    background: white;
+    padding: 25px 5%;
+    gap: 20px;
+}
+
+/* Styles the layout and alignment of each Home page feature card. */
+.feature-card {
+    text-align: center;
+    padding: 15px;
+}
+
+/* Creates the circular icon area used by feature cards. */
+.feature-icon {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 12px;
+    font-size: 23px;
+    font-weight: bold;
+}
+
+/* Sets the blue colour theme for a feature icon. */
+.icon-blue {
+    background: #d9f4f5;
+    color: #087f88;
+}
+
+/* Sets the orange colour theme for a feature icon. */
+.icon-orange {
+    background: #fff0d7;
+    color: #e69a22;
+}
+
+/* Sets the purple colour theme for a feature icon. */
+.icon-purple {
+    background: #eee2ff;
+    color: #8954bd;
+}
+
+/* Styles the title of each feature card. */
+.feature-card h4 {
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+/* Styles the description inside each feature card. */
+.feature-card p {
+    color: #58677c;
+    font-size: 12px;
+}
+
+
+/* ==============================
+   FOOTER
+============================== */
+
+/* Styles the website footer at the bottom of the page. */
+footer {
+    text-align: center;
+    padding: 18px;
+    background: #05294d;
+    color: #dcecff;
+    font-size: 12px;
+}
+
+
+/* ==============================
+   RESPONSIVE DESIGN
+============================== */
+
+@media (max-width: 768px) {
+
+    /* Styles the top navigation bar, including its background, spacing, and alignment. */
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    /* Arranges the navigation links in a horizontal row. */
+    .navbar nav {
+        gap: 20px;
+    }
+
+    /* Styles the main introductory banner on the Home page. */
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 40px 20px;
+    }
+
+    /* Styles the descriptive paragraph in the Home page banner. */
+    .hero-content p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    /* Arranges the Home page action buttons. */
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    /* Creates the decorative illustration area in the Home page banner. */
+    .hero-illustration {
+        width: 100%;
+        max-width: 400px;
+    }
+
+    /* Arranges the feature cards below the Home page banner. */
+    .features {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 400px) {
+
+    /* Styles the main heading in the Home page banner. */
+    .hero-content h1 {
+        font-size: 29px;
+    }
+
+    /* Creates the decorative illustration area in the Home page banner. */
+    .hero-illustration {
+        transform: scale(0.9);
+    }
+}
+
+
+/* =================================
+   SELECT DATA TYPE PAGE
+================================= */
+
+/* Styles the Select Data Type page's main content area. */
+.selection-section {
+    min-height: 560px;
+    padding: 55px 5%;
+    background: linear-gradient(
+        120deg,
+        #ffffff,
+        #edf5ff
+    );
+}
+
+/* Centres and spaces the heading area on the Select Data Type page. */
+.selection-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+/* Styles the main heading on the Select Data Type page. */
+.selection-heading h1 {
+    font-size: 30px;
+    color: #10213d;
+    margin-bottom: 12px;
+}
+
+/* Styles the description below the Select Data Type heading. */
+.selection-heading p {
+    font-size: 15px;
+    color: #40516b;
+}
+
+
+/* DATA CARDS */
+
+/* Arranges the Individual, Ungrouped, and Grouped data selection cards. */
+.data-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    max-width: 850px;
+    margin: auto;
+}
+
+/* Styles each data type selection card. */
+.data-card {
+    background: white;
+    border: 1px solid #d8e3ee;
+    border-radius: 12px;
+    min-height: 220px;
+    padding: 25px 15px;
+    text-align: center;
+    color: #10213d;
+    box-shadow: 0 3px 10px rgba(20, 55, 85, 0.06);
+    transition: 0.3s;
+}
+
+/* Adds a hover effect to a data type selection card. */
+.data-card:hover {
+    transform: translateY(-6px);
+    border-color: #078b91;
+    box-shadow: 0 8px 20px rgba(7, 139, 145, 0.15);
+}
+
+/* Highlights a selected data type card. */
+.selected-card {
+    border: 2px solid #078b91;
+    background: #f0fcfa;
+}
+
+
+/* DATA ICONS */
+
+/* Controls the size and alignment of icons on the data type cards. */
+.data-icon {
+    height: 65px;
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #087e9c;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+/* Adjusts the layout of the Individual Series icon. */
+.individual-icon {
+    flex-direction: column;
+    line-height: 0.9;
+    font-size: 22px;
+}
+
+/* Styles the frequency table icon. */
+.table-icon {
+    font-size: 55px;
+    color: #1678bb;
+}
+
+/* Styles the grouped data icon. */
+.grouped-icon {
+    color: #0878b5;
+    font-size: 35px;
+    letter-spacing: -5px;
+}
+
+/* Styles the title on each data type card. */
+.data-card h2 {
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+/* Styles the description on each data type card. */
+.data-card p {
+    color: #526177;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+
+/* NEXT BUTTON */
+
+/* Centres the button below the data type cards. */
+.selection-button {
+    text-align: center;
+    margin-top: 35px;
+}
+
+/* Sets the minimum width and alignment of the Next button. */
+.selection-button .btn-primary {
+    min-width: 125px;
+    text-align: center;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 650px) {
+
+    /* Arranges the Individual, Ungrouped, and Grouped data selection cards. */
+    .data-cards {
+        grid-template-columns: 1fr;
+        max-width: 350px;
+    }
+
+    /* Styles the main heading on the Select Data Type page. */
+    .selection-heading h1 {
+        font-size: 25px;
+    }
+
+    /* Styles the Select Data Type page's main content area. */
+    .selection-section {
+        padding: 35px 18px;
+    }
+}
+
+
+/* =================================
+   INDIVIDUAL DATA CALCULATOR
+================================= */
+
+/* Styles the main layout of the original Individual calculator page. */
+.calculator-section {
+    min-height: 570px;
+    padding: 45px 5%;
+    background: linear-gradient(
+        110deg,
+        #ffffff,
+        #eaf3ff
+    );
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 35px;
+}
+
+/* Controls the width of the calculator form and its content. */
+.calculator-content {
+    width: 65%;
+    max-width: 750px;
+}
+
+/* Styles the calculator page heading. */
+.calculator-content h1 {
+    font-size: 29px;
+    margin-bottom: 28px;
+    color: #10213d;
+}
+
+/* Styles labels directly inside the calculator form. */
+.calculator-content form > label {
+    display: block;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 9px;
+}
+
+/* Styles the text input used to enter individual data values. */
+.calculator-content input[type="text"] {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #d2dfeb;
+    border-radius: 7px;
+    outline: none;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+/* Highlights the text input while the user is typing. */
+.calculator-content input[type="text"]:focus {
+    border-color: #078b91;
+    box-shadow: 0 0 5px #078b9140;
+}
+
+/* Styles the heading above the calculation options. */
+.calculator-content h3 {
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+
+/* Arranges the available statistical calculation options. */
+.calculation-options {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+/* Styles the labels beside calculation checkboxes. */
+.calculation-options label {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    font-size: 13px;
+    margin-bottom: 14px;
+    cursor: pointer;
+}
+
+/* Sets the colour and size of calculation checkboxes. */
+.calculation-options input[type="checkbox"] {
+    accent-color: #078b91;
+    width: 15px;
+    height: 15px;
+}
+
+/* Styles the Calculate button. */
+.calculate-btn {
+    border: none;
+    cursor: pointer;
+    min-width: 150px;
+    font-size: 14px;
+}
+
+
+/* ILLUSTRATION */
+
+/* Creates the decorative chart area beside the calculator form. */
+.calculator-illustration {
+    width: 30%;
+    height: 240px;
+    position: relative;
+    background: #dcecff;
+    border-radius: 25px;
+    display: flex;
+    align-items: end;
+    justify-content: center;
+    padding: 25px;
+}
+
+/* Arranges the larger decorative chart bars. */
+.large-chart {
+    display: flex;
+    align-items: end;
+    gap: 13px;
+    height: 150px;
+}
+
+/* Sets the common size and shape of the decorative chart bars. */
+.large-chart div {
+    width: 35px;
+    border-radius: 5px 5px 0 0;
+}
+
+/* Styles the first bar in the calculator illustration. */
+.large-chart div:nth-child(1) {
+    height: 65px;
+    background: #12b8b0;
+}
+
+/* Styles the second bar in the calculator illustration. */
+.large-chart div:nth-child(2) {
+    height: 95px;
+    background: #1598c5;
+}
+
+/* Styles the third bar in the calculator illustration. */
+.large-chart div:nth-child(3) {
+    height: 125px;
+    background: #087eaa;
+}
+
+/* Styles the fourth bar in the calculator illustration. */
+.large-chart div:nth-child(4) {
+    height: 150px;
+    background: #07517d;
+}
+
+/* Positions and styles the arrow in the calculator illustration. */
+.chart-arrow {
+    position: absolute;
+    top: 5px;
+    right: 20px;
+    font-size: 65px;
+    color: #0866a8;
+}
+
+
+/* ERROR MESSAGE */
+
+/* Displays validation or calculation errors in a highlighted message box. */
+.error-message {
+    background: #ffe8e8;
+    color: #a52222;
+    padding: 12px;
+    border-radius: 7px;
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+
+/* RESULTS */
+
+/* Creates the container for displaying calculation results. */
+.calculation-results {
+    background: white;
+    border: 1px solid #d9e6ed;
+    border-radius: 10px;
+    padding: 20px;
+    margin-top: 25px;
+}
+
+/* Styles the heading above the calculation results. */
+.calculation-results h2 {
+    font-size: 20px;
+    margin-bottom: 15px;
+    color: #078b91;
+}
+
+/* Arranges each result label and its calculated value. */
+.result-item {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 11px;
+    border-bottom: 1px solid #e6edf3;
+    font-size: 14px;
+}
+
+/* Highlights the calculated value in each result row. */
+.result-item span {
+    font-weight: bold;
+    color: #087e88;
+    text-align: right;
+}
+
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    /* Styles the main layout of the original Individual calculator page. */
+    .calculator-section {
+        flex-direction: column;
+        padding: 30px 20px;
+    }
+
+    /* Controls the width of the calculator form and its content. */
+    .calculator-content {
+        width: 100%;
+    }
+
+    /* Creates the decorative chart area beside the calculator form. */
+    .calculator-illustration {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    /* Arranges the available statistical calculation options. */
+    .calculation-options {
+        grid-template-columns: 1fr;
+    }
+
+    /* Styles the calculator page heading. */
+    .calculator-content h1 {
+        font-size: 24px;
+    }
+}
+
+
+/* =================================
+   STEP BY STEP SOLUTIONS
+================================= */
+
+/* Creates the main container for step-by-step calculation explanations. */
+.steps-section {
+    margin-top: 30px;
+    padding: 22px;
+    background: #ffffff;
+    border: 1px solid #dce6ee;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(20, 55, 85, 0.05);
+}
+
+/* Styles the step-by-step solutions heading. */
+.steps-section h2 {
+    color: #10213d;
+    font-size: 23px;
+    margin-bottom: 8px;
+}
+
+/* Styles the introductory text above the calculation steps. */
+.steps-intro {
+    color: #64748b;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+
+/* EXPANDABLE STEP CARD */
+
+/* Styles each expandable calculation step. */
+.step-card {
+    background: #f8fbff;
+    border: 1px solid #dce6ee;
+    border-radius: 9px;
+    margin-bottom: 14px;
+    overflow: hidden;
+}
+
+/* Styles the clickable heading of an expandable calculation step. */
+.step-card summary {
+    cursor: pointer;
+    padding: 16px;
+    font-size: 15px;
+    font-weight: bold;
+    color: #10213d;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    list-style: none;
+}
+
+/* Hides the browser's default marker on expandable step headings. */
+.step-card summary::-webkit-details-marker {
+    display: none;
+}
+
+/* Displays a plus symbol before a closed calculation step. */
+.step-card summary::before {
+    content: "+";
+    color: #078b91;
+    font-size: 21px;
+}
+
+/* Changes the plus symbol to a minus when a step is open. */
+.step-card[open] summary::before {
+    content: "−";
+}
+
+/* Styles secondary text inside a calculation step heading. */
+.step-card summary span {
+    color: #078b91;
+    font-size: 12px;
+    font-weight: normal;
+}
+
+/* Highlights the heading of an expanded calculation step. */
+.step-card[open] summary {
+    background: #e9f7f6;
+    border-bottom: 1px solid #d5e9e8;
+}
+
+
+/* STEP CONTENT */
+
+/* Sets the spacing inside an expanded calculation step. */
+.step-content {
+    padding: 20px;
+}
+
+/* Styles subheadings inside the calculation explanation. */
+.step-content h4 {
+    color: #087e88;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+/* Highlights the statistical formula used in a calculation. */
+.formula-box {
+    background: #eaf3ff;
+    border-left: 4px solid #087eaa;
+    padding: 15px;
+    border-radius: 5px;
+    color: #123c65;
+    font-size: 15px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    overflow-wrap: anywhere;
+}
+
+/* Styles the area containing the detailed arithmetic working. */
+.working-box {
+    background: #ffffff;
+    border: 1px solid #dce6ee;
+    border-radius: 7px;
+    padding: 18px;
+    font-size: 14px;
+    line-height: 1.9;
+    color: #34465c;
+    white-space: pre-line;
+    overflow-wrap: anywhere;
+}
+
+/* Highlights an expanded calculation step card. */
+.step-card[open] {
+    border-color: #078b91;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    /* Creates the main container for step-by-step calculation explanations. */
+    .steps-section {
+        padding: 15px;
+    }
+
+    /* Styles the clickable heading of an expandable calculation step. */
+    .step-card summary {
+        font-size: 13px;
+    }
+
+    /* Sets the spacing inside an expanded calculation step. */
+    .step-content {
+        padding: 12px;
+    }
+
+    /* Styles the area containing the detailed arithmetic working. */
+    .working-box {
+        font-size: 12px;
+    }
+}
+
+
+/* Ungrouped Frequency Calculator */
+
+/* Sets the spacing around the ungrouped frequency input table. */
+.frequency-table {
+    margin: 25px 0;
+}
+
+.frequency-header,
+.frequency-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-bottom: 12px;
+}
+
+/* Styles the column headings in the frequency input table. */
+.frequency-header label {
+    font-weight: bold;
+    color: #173b63;
+}
+
+/* Styles the input fields in the frequency table. */
+.frequency-row input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccd6e0;
+    border-radius: 8px;
+    font-size: 15px;
+    box-sizing: border-box;
+}
+
+/* Styles the helper note below the frequency table. */
+.input-note {
+    color: #687789;
+    font-size: 13px;
+    margin-bottom: 25px;
+}
+
+/* Arranges the available statistical calculation options. */
+.calculation-options {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin: 20px 0;
+}
+
+/* Styles the labels beside calculation checkboxes. */
+.calculation-options label {
+    color: #26394d;
+    font-size: 14px;
+}
+
+@media (max-width: 600px) {
+    /* Arranges the available statistical calculation options. */
+    .calculation-options {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* Displays validation or calculation errors in a highlighted message box. */
+.error-message {
+    background: #ffe5e5;
+    color: #a40000;
+    padding: 14px;
+    border-radius: 8px;
+    margin-top: 20px;
+}
+
+/* Sets the spacing around the calculation results. */
+.results-container {
+    margin-top: 35px;
+}
+
+/* Styles an individual statistical result card. */
+.result-card {
+    background: #ffffff;
+    border: 1px solid #dce5ee;
+    border-radius: 10px;
+    padding: 15px;
+    margin: 12px 0;
+}
+
+/* Styles the title inside a statistical result card. */
+.result-card h3 {
+    color: #173b63;
+    margin-bottom: 8px;
+}
+
+/* Styles the calculated value inside a statistical result card. */
+.result-card p {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* Styles the area containing the detailed arithmetic working. */
+.working-box {
+    background: #f7f9fc;
+    border: 1px solid #dce5ee;
+    border-radius: 10px;
+    padding: 18px;
+    margin: 15px 0;
+}
+
+/* Styles the clickable heading of a working or explanation panel. */
+.working-box summary {
+    cursor: pointer;
+    font-weight: bold;
+    color: #173b63;
+}
+
+/* Preserves line breaks and readable spacing in calculation working text. */
+.working-box pre {
+    white-space: pre-wrap;
+    font-family: inherit;
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+}
+
+
+/* ===== Ungrouped Calculator UI ===== */
+
+/* Sets the width, alignment, and outer spacing of the Ungrouped Calculator page. */
+.ungrouped-page {
+    max-width: 1050px;
+    margin: 35px auto;
+    padding: 0 20px 45px;
+}
+
+/* Styles the banner heading of the Ungrouped Calculator page. */
+.ungrouped-heading {
+    background: linear-gradient(120deg, #173b63, #087e8b);
+    color: white;
+    border-radius: 16px;
+    padding: 32px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+/* Styles the small uppercase label above a calculator page heading. */
+.page-label {
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #b8e7e9;
+    font-weight: bold;
+}
+
+/* Styles the main heading of the Ungrouped Calculator page. */
+.ungrouped-heading h1 {
+    font-size: 27px;
+    margin: 12px 0;
+}
+
+/* Styles the description in the Ungrouped Calculator banner. */
+.ungrouped-heading p {
+    color: #e0eff4;
+    margin: 0;
+}
+
+/* Styles the decorative icon or symbol in a calculator page banner. */
+.heading-icon {
+    font-size: 48px;
+    font-weight: bold;
+    background: #ffffff20;
+    border-radius: 14px;
+    padding: 12px 22px;
+}
+
+.ug-section,
+/* Styles the results panel on the Ungrouped Calculator page. */
+.ug-results {
+    background: white;
+    padding: 27px;
+    border: 1px solid #e1e8ef;
+    border-radius: 14px;
+    margin-bottom: 22px;
+    box-shadow: 0 4px 15px #173b630c;
+}
+
+/* Arranges the number, title, and description of an Ungrouped Calculator section. */
+.ug-section-title {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 24px;
+}
+
+/* Styles the numbered marker beside a section heading. */
+.section-number {
+    background: #e4f3f4;
+    color: #087e8b;
+    font-weight: bold;
+    padding: 12px;
+    border-radius: 10px;
+}
+
+/* Styles the title of an Ungrouped Calculator section. */
+.ug-section-title h2 {
+    color: #173b63;
+    font-size: 20px;
+    margin: 0 0 5px;
+}
+
+/* Styles the description below an Ungrouped Calculator section title. */
+.ug-section-title p {
+    color: #788695;
+    font-size: 13px;
+    margin: 0;
+}
+
+.ug-table-header,
+/* Styles each row of the ungrouped input table. */
+.ug-table-row {
+    display: grid;
+    grid-template-columns: 75px 1fr 1fr;
+    align-items: center;
+    gap: 15px;
+    padding: 12px 15px;
+}
+
+/* Styles the header row of the ungrouped input table. */
+.ug-table-header {
+    background: #f0f5f8;
+    color: #173b63;
+    font-weight: bold;
+    font-size: 13px;
+    border-radius: 8px;
+}
+
+/* Styles each row of the ungrouped input table. */
+.ug-table-row {
+    border-bottom: 1px solid #edf0f4;
+}
+
+/* Styles the row number displayed beside each input row. */
+.row-number {
+    color: #8795a3;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* Styles the value and frequency input fields. */
+.ug-table-row input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #d9e1e9;
+    border-radius: 7px;
+    outline: none;
+    box-sizing: border-box;
+}
+
+/* Highlights an ungrouped table input while it is being edited. */
+.ug-table-row input:focus {
+    border-color: #087e8b;
+    box-shadow: 0 0 0 3px #087e8b15;
+}
+
+/* Displays a helpful input instruction below the ungrouped table. */
+.ug-hint {
+    background: #f0f8fa;
+    color: #56717d;
+    padding: 12px;
+    border-radius: 8px;
+    margin-top: 17px;
+    font-size: 13px;
+}
+
+/* Arranges the statistical calculation choices in a grid. */
+.ug-options {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 13px;
+}
+
+/* Styles each selectable statistical calculation option. */
+.ug-option {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 15px;
+    border: 1px solid #e0e7ed;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+/* Highlights a calculation option when the pointer is over it. */
+.ug-option:hover {
+    border-color: #087e8b;
+    background: #f5fbfb;
+}
+
+/* Styles the checkbox for an ungrouped calculation option. */
+.ug-option input {
+    accent-color: #087e8b;
+    width: 17px;
+    height: 17px;
+}
+
+/* Creates the small symbol box beside a calculation option. */
+.option-symbol {
+    width: 39px;
+    height: 39px;
+    display: grid;
+    place-items: center;
+    background: #e8f4f5;
+    color: #087e8b;
+    border-radius: 9px;
+    font-weight: bold;
+    flex-shrink: 0;
+}
+
+.ug-option strong,
+/* Styles the short description of an ungrouped calculation option. */
+.ug-option small {
+    display: block;
+}
+
+/* Styles the main name of an ungrouped calculation option. */
+.ug-option strong {
+    color: #173b63;
+    font-size: 14px;
+}
+
+/* Styles the short description of an ungrouped calculation option. */
+.ug-option small {
+    color: #82909e;
+    font-size: 12px;
+    margin-top: 4px;
+}
+
+/* Arranges the Back and Calculate buttons on the ungrouped page. */
+.ug-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.ug-back-btn,
+/* Styles the Calculate button on the ungrouped page. */
+.ug-calculate-btn {
+    padding: 13px 22px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* Styles the Back button on the ungrouped page. */
+.ug-back-btn {
+    color: #173b63;
+    border: 1px solid #d5dee7;
+    background: white;
+}
+
+/* Styles the Calculate button on the ungrouped page. */
+.ug-calculate-btn {
+    color: white;
+    background: #087e8b;
+    border: none;
+    cursor: pointer;
+}
+
+/* Changes the Calculate button colour on hover. */
+.ug-calculate-btn:hover {
+    background: #066773;
+}
+
+/* Styles the results panel on the Ungrouped Calculator page. */
+.ug-results {
+    margin-top: 30px;
+}
+
+/* Arranges the statistical result cards in a grid. */
+.ug-result-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+/* Styles each result card on the Ungrouped Calculator page. */
+.ug-result-card {
+    background: #f5f9fb;
+    border-left: 4px solid #087e8b;
+    padding: 18px;
+    border-radius: 9px;
+}
+
+/* Styles the name or label of a result. */
+.ug-result-card span {
+    display: block;
+    color: #68798a;
+    font-size: 13px;
+    margin-bottom: 9px;
+}
+
+/* Highlights the numerical result value. */
+.ug-result-card strong {
+    color: #173b63;
+    font-size: 21px;
+    overflow-wrap: anywhere;
+}
+
+/* Adds spacing above the step-by-step working heading. */
+.ug-working-heading {
+    margin-top: 32px;
+}
+
+/* Creates a bordered expandable panel for an ungrouped calculation explanation. */
+.ug-working-box {
+    border: 1px solid #dfe7ed;
+    border-radius: 9px;
+    margin: 12px 0;
+    overflow: hidden;
+}
+
+/* Styles the clickable heading of an ungrouped calculation explanation. */
+.ug-working-box summary {
+    background: #f3f7fa;
+    padding: 16px;
+    color: #173b63;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Highlights the formula used in an ungrouped calculation. */
+.ug-formula {
+    background: #eaf5f5;
+    padding: 14px 18px;
+    color: #176c75;
+}
+
+/* Removes extra bottom spacing from the formula paragraph. */
+.ug-formula p {
+    margin-bottom: 0;
+}
+
+/* Displays ungrouped calculation working while preserving line breaks. */
+.ug-working-box pre {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    padding: 18px;
+    line-height: 1.8;
+    font-family: inherit;
+    font-size: 14px;
+    color: #35475a;
+}
+
+/* Displays an error message on the Ungrouped Calculator page. */
+.ug-error {
+    padding: 15px;
+    margin: 20px 0;
+    border-radius: 8px;
+    background: #fff0f0;
+    color: #a40000;
+}
+
+@media (max-width: 650px) {
+    /* Styles the banner heading of the Ungrouped Calculator page. */
+    .ungrouped-heading {
+        padding: 22px;
+    }
+
+    /* Styles the main heading of the Ungrouped Calculator page. */
+    .ungrouped-heading h1 {
+        font-size: 21px;
+    }
+
+    /* Styles the decorative icon or symbol in a calculator page banner. */
+    .heading-icon {
+        font-size: 30px;
+        padding: 8px 14px;
+    }
+
+    .ug-options,
+    /* Arranges the statistical result cards in a grid. */
+    .ug-result-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .ug-section,
+    /* Styles the results panel on the Ungrouped Calculator page. */
+    .ug-results {
+        padding: 17px;
+    }
+
+    .ug-table-header,
+    /* Styles each row of the ungrouped input table. */
+    .ug-table-row {
+        grid-template-columns: 35px 1fr 1fr;
+        gap: 7px;
+        padding: 10px 5px;
+    }
+
+    /* Styles the header row of the ungrouped input table. */
+    .ug-table-header {
+        font-size: 11px;
+    }
+
+    /* Styles the value and frequency input fields. */
+    .ug-table-row input {
+        padding: 9px 5px;
+        min-width: 0;
+    }
+}
+
+
+/* ===== Grouped Frequency Calculator ===== */
+
+/* Sets the width, alignment, and outer spacing of the Grouped Calculator page. */
+.grouped-page {
+    max-width: 1050px;
+    margin: 35px auto;
+    padding: 0 20px 45px;
+}
+
+/* Styles the banner heading of the Grouped Calculator page. */
+.grouped-heading {
+    background: linear-gradient(120deg, #173b63, #087e8b);
+    color: white;
+    border-radius: 16px;
+    padding: 32px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+/* Styles the main heading of the Grouped Calculator page. */
+.grouped-heading h1 {
+    font-size: 27px;
+    margin: 12px 0;
+}
+
+/* Styles the description in the Grouped Calculator banner. */
+.grouped-heading p {
+    color: #e0eff4;
+    margin: 0;
+}
+
+/* Styles the input and results panels on the Grouped Calculator page. */
+.grouped-section {
+    background: white;
+    padding: 27px;
+    border: 1px solid #e1e8ef;
+    border-radius: 14px;
+    margin-bottom: 22px;
+    box-shadow: 0 4px 15px #173b630c;
+}
+
+/* Arranges the number, title, and description of a grouped calculator section. */
+.grouped-section-title {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 24px;
+}
+
+/* Styles the title of a grouped calculator section. */
+.grouped-section-title h2 {
+    color: #173b63;
+    font-size: 20px;
+    margin: 0 0 5px;
+}
+
+/* Styles the description below a grouped calculator section title. */
+.grouped-section-title p {
+    color: #788695;
+    font-size: 13px;
+    margin: 0;
+}
+
+.grouped-table-header,
+/* Styles each grouped frequency input row. */
+.grouped-table-row {
+    display: grid;
+    grid-template-columns: 55px 1fr 1fr 1fr;
+    align-items: center;
+    gap: 12px;
+    padding: 12px;
+}
+
+/* Styles the header row of the grouped frequency input table. */
+.grouped-table-header {
+    background: #f0f5f8;
+    color: #173b63;
+    font-weight: bold;
+    font-size: 13px;
+    border-radius: 8px;
+}
+
+/* Styles each grouped frequency input row. */
+.grouped-table-row {
+    border-bottom: 1px solid #edf0f4;
+}
+
+/* Styles the class limit and frequency input fields. */
+.grouped-table-row input {
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    padding: 12px 8px;
+    border: 1px solid #d9e1e9;
+    border-radius: 7px;
+    outline: none;
+}
+
+/* Highlights a grouped table input while it is being edited. */
+.grouped-table-row input:focus {
+    border-color: #087e8b;
+    box-shadow: 0 0 0 3px #087e8b15;
+}
+
+/* Displays a helpful instruction below the grouped frequency table. */
+.grouped-hint {
+    background: #f0f8fa;
+    color: #56717d;
+    padding: 12px;
+    border-radius: 8px;
+    margin-top: 17px;
+    font-size: 13px;
+}
+
+/* Arranges the statistical calculation choices for grouped data. */
+.grouped-options {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 13px;
+}
+
+/* Styles each selectable grouped calculation option. */
+.grouped-option {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 15px;
+    border: 1px solid #e0e7ed;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+/* Highlights a grouped calculation option on hover. */
+.grouped-option:hover {
+    border-color: #087e8b;
+    background: #f5fbfb;
+}
+
+/* Styles the checkbox for a grouped calculation option. */
+.grouped-option input {
+    accent-color: #087e8b;
+    width: 17px;
+    height: 17px;
+}
+
+.grouped-option strong,
+/* Styles the short description of a grouped calculation option. */
+.grouped-option small {
+    display: block;
+}
+
+/* Styles the main name of a grouped calculation option. */
+.grouped-option strong {
+    color: #173b63;
+    font-size: 14px;
+}
+
+/* Styles the short description of a grouped calculation option. */
+.grouped-option small {
+    color: #82909e;
+    font-size: 12px;
+    margin-top: 4px;
+}
+
+/* Arranges the action buttons on the Grouped Calculator page. */
+.grouped-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+/* Makes the grouped calculation output table horizontally scrollable when needed. */
+.grouped-output-table {
+    width: 100%;
+    overflow-x: auto;
+    margin-bottom: 30px;
+}
+
+/* Sets the size, alignment, and minimum width of the grouped output table. */
+.grouped-output-table table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+    min-width: 450px;
+}
+
+/* Styles the column headings in the grouped output table. */
+.grouped-output-table th {
+    background: #173b63;
+    color: white;
+    padding: 13px 10px;
+}
+
+/* Styles the cells in the grouped output table. */
+.grouped-output-table td {
+    padding: 13px 10px;
+    border-bottom: 1px solid #e4eaf0;
+    color: #35475a;
+}
+
+/* Adds alternate shading to even rows of the grouped output table. */
+.grouped-output-table tbody tr:nth-child(even) {
+    background: #f4f8fa;
+}
+
+/* Highlights the totals row at the bottom of the grouped output table. */
+.grouped-output-table tfoot {
+    background: #eaf5f5;
+    color: #173b63;
+}
+
+@media (max-width: 650px) {
+    /* Styles the banner heading of the Grouped Calculator page. */
+    .grouped-heading {
+        padding: 22px;
+    }
+
+    /* Styles the main heading of the Grouped Calculator page. */
+    .grouped-heading h1 {
+        font-size: 21px;
+    }
+
+    /* Styles the input and results panels on the Grouped Calculator page. */
+    .grouped-section {
+        padding: 17px;
+    }
+
+    /* Arranges the statistical calculation choices for grouped data. */
+    .grouped-options {
+        grid-template-columns: 1fr;
+    }
+
+    .grouped-table-header,
+    /* Styles each grouped frequency input row. */
+    .grouped-table-row {
+        grid-template-columns: 30px 1fr 1fr 1fr;
+        gap: 5px;
+        padding: 8px 3px;
+    }
+
+    /* Styles the header row of the grouped frequency input table. */
+    .grouped-table-header {
+        font-size: 10px;
+    }
+
+    /* Styles the class limit and frequency input fields. */
+    .grouped-table-row input {
+        padding: 9px 4px;
+        font-size: 12px;
+    }
+}
+
+
+/* ===== Individual Series Calculator UI ===== */
+
+/* Sets the width, alignment, and outer spacing of the Individual Series Calculator page. */
+.individual-page {
+    max-width: 1050px;
+    margin: 35px auto;
+    padding: 0 20px 45px;
+}
+
+/* Styles the banner heading of the Individual Series Calculator page. */
+.individual-heading {
+    background: linear-gradient(120deg, #173b63, #087e8b);
+    color: white;
+    border-radius: 16px;
+    padding: 32px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+/* Styles the main heading of the Individual Series Calculator page. */
+.individual-heading h1 {
+    font-size: 27px;
+    margin: 12px 0;
+}
+
+/* Styles the description in the Individual Series Calculator banner. */
+.individual-heading p {
+    color: #e0eff4;
+    margin: 0;
+}
+
+/* Styles the input and results panels on the Individual Series Calculator page. */
+.individual-section {
+    background: white;
+    padding: 27px;
+    border: 1px solid #e1e8ef;
+    border-radius: 14px;
+    margin-bottom: 22px;
+    box-shadow: 0 4px 15px #173b630c;
+}
+
+/* Arranges the number, title, and description of an Individual Calculator section. */
+.individual-section-title {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 24px;
+}
+
+/* Styles the title of an Individual Calculator section. */
+.individual-section-title h2 {
+    color: #173b63;
+    font-size: 20px;
+    margin: 0 0 5px;
+}
+
+/* Styles the description below an Individual Calculator section title. */
+.individual-section-title p {
+    color: #788695;
+    font-size: 13px;
+    margin: 0;
+}
+
+/* Styles the label above the individual data input field. */
+.individual-label {
+    display: block;
+    color: #173b63;
+    font-weight: bold;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+/* Styles the text area where users enter individual data values. */
+.individual-page textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 16px;
+    border: 1px solid #d9e1e9;
+    border-radius: 9px;
+    font-family: inherit;
+    font-size: 15px;
+    resize: vertical;
+    outline: none;
+    color: #35475a;
+}
+
+/* Highlights the individual data text area while the user is typing. */
+.individual-page textarea:focus {
+    border-color: #087e8b;
+    box-shadow: 0 0 0 3px #087e8b15;
+}
+
+/* Displays an input instruction below the individual data field. */
+.individual-hint {
+    background: #f0f8fa;
+    color: #56717d;
+    padding: 12px;
+    border-radius: 8px;
+    margin-top: 14px;
+    font-size: 13px;
+}
+
+/* Arranges the statistical calculation choices for individual data. */
+.individual-options {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 13px;
+}
+
+/* Styles each selectable individual calculation option. */
+.individual-option {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 15px;
+    border: 1px solid #e0e7ed;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+/* Highlights an individual calculation option on hover. */
+.individual-option:hover {
+    border-color: #087e8b;
+    background: #f5fbfb;
+}
+
+/* Styles the checkbox for an individual calculation option. */
+.individual-option input {
+    accent-color: #087e8b;
+    width: 17px;
+    height: 17px;
+}
+
+.individual-option strong,
+/* Styles the short description of an individual calculation option. */
+.individual-option small {
+    display: block;
+}
+
+/* Styles the main name of an individual calculation option. */
+.individual-option strong {
+    color: #173b63;
+    font-size: 14px;
+}
+
+/* Styles the short description of an individual calculation option. */
+.individual-option small {
+    color: #82909e;
+    font-size: 12px;
+    margin-top: 4px;
+}
+
+/* Arranges the Back and Calculate buttons on the Individual Calculator page. */
+.individual-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+/* Adds spacing above the Individual Calculator step-by-step working heading. */
+.individual-working-heading {
+    margin-top: 32px;
+}
+
+@media (max-width: 650px) {
+
+    /* Styles the banner heading of the Individual Series Calculator page. */
+    .individual-heading {
+        padding: 22px;
+    }
+
+    /* Styles the main heading of the Individual Series Calculator page. */
+    .individual-heading h1 {
+        font-size: 21px;
+    }
+
+    /* Styles the input and results panels on the Individual Series Calculator page. */
+    .individual-section {
+        padding: 17px;
+    }
+
+    /* Arranges the statistical calculation choices for individual data. */
+    .individual-options {
+        grid-template-columns: 1fr;
+    }
+
+    /* Arranges the Back and Calculate buttons on the Individual Calculator page. */
+    .individual-actions {
+        flex-wrap: wrap;
+    }
+
+}
+
+
+/* ABOUT PAGE */
+
+/* Sets the width, alignment, and spacing of the About page. */
+.about-page {
+    max-width: 1000px;
+    margin: 35px auto;
+    padding: 20px;
+}
+
+/* Styles the main banner at the top of the About page. */
+.about-heading {
+    text-align: center;
+    background: #173b63;
+    color: white;
+    padding: 45px 25px;
+    border-radius: 15px;
+    margin-bottom: 25px;
+}
+
+/* Styles the small label above the About page heading. */
+.about-label {
+    color: #5de0d0;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+/* Styles the main title of the About page. */
+.about-heading h1 {
+    margin: 15px 0;
+    font-size: 32px;
+}
+
+/* Styles the descriptive text in the About page banner. */
+.about-heading p {
+    color: #e2edf5;
+    line-height: 1.7;
+}
+
+/* Styles each content panel on the About page. */
+.about-section {
+    background: white;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.07);
+}
+
+/* Styles About page section headings with a teal accent border. */
+.about-section h2 {
+    color: #173b63;
+    margin-bottom: 15px;
+    border-left: 4px solid #087e8b;
+    padding-left: 12px;
+}
+
+.about-section p,
+.about-section li {
+    color: #555;
+    line-height: 1.8;
+}
+
+/* Sets indentation for the About page objective list. */
+.about-section ul {
+    padding-left: 25px;
+}
+
+/* Arranges the technology information cards in a grid. */
+.technology-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+/* Styles each technology card, such as HTML, CSS, Python, and Flask. */
+.technology-card {
+    background: #f0f7fa;
+    border-left: 4px solid #087e8b;
+    padding: 18px;
+    border-radius: 8px;
+}
+
+/* Styles the name of each technology. */
+.technology-card h3 {
+    color: #173b63;
+    margin-bottom: 8px;
+}
+
+/* Styles the description of each technology. */
+.technology-card p {
+    margin: 0;
+}
+
+/* Styles the closing Thank You section on the About page. */
+.about-footer {
+    text-align: center;
+    background: #eaf5f7;
+    padding: 30px;
+    border-radius: 12px;
+}
+
+/* Styles the Thank You heading. */
+.about-footer h2 {
+    color: #173b63;
+}
+
+/* Styles the Back to Home link as a button. */
+.about-footer a {
+    display: inline-block;
+    margin-top: 15px;
+    background: #087e8b;
+    color: white;
+    padding: 11px 25px;
+    text-decoration: none;
+    border-radius: 7px;
+}
+
+/* Changes the Back to Home button colour on hover. */
+.about-footer a:hover {
+    background: #173b63;
+}
+
+@media (max-width: 600px) {
+    /* Arranges the technology information cards in a grid. */
+    .technology-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Styles the main title of the About page. */
+    .about-heading h1 {
+        font-size: 25px;
+    }
+}
+
+
+/* PROJECT TEAM SECTION */
+
+/* Arranges the project team member cards. */
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin-top: 20px;
+}
+
+/* Styles each project team member card. */
+.team-card {
+    background: #f0f7fa;
+    border: 1px solid #d5e8ed;
+    border-top: 4px solid #087e8b;
+    padding: 25px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+/* Styles the name of each project team member. */
+.team-card h3 {
+    color: #173b63;
+    margin-bottom: 8px;
+}
+
+/* Styles the course information below each team member's name. */
+.team-card p {
+    margin: 0;
+}
+
+/* Styles the MCA I Mini Project label. */
+.project-type {
+    text-align: center;
+    font-weight: bold;
+    color: #087e8b;
+    margin-top: 20px;
+}
+
+@media (max-width: 600px) {
+    /* Arranges the project team member cards. */
+    .team-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* =========================================
+   MOBILE RESPONSIVE RULES - HOW THEY WORK
+   =========================================
+   @media (max-width: 768px): adjusts layouts for tablets and smaller screens.
+   @media (max-width: 650px): stacks cards and controls on narrow screens.
+   @media (max-width: 600px): improves spacing and text sizes on phones.
+   @media (max-width: 480px): adds extra adjustments for small phones.
+   These rules override earlier desktop styles only when the screen is narrow.
+   ========================================= */

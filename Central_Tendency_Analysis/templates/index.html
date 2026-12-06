@@ -1,0 +1,85 @@
+
+{% extends "base.html" %}
+
+{% block title %}Home | Central Tendency Analysis Tool{% endblock %}
+
+{% block content %}
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <h1>
+            Central Tendency<br>
+            Analysis Tool
+        </h1>
+
+        <h3>Analyze. Calculate. Understand.</h3>
+
+        <p>
+            A simple statistical calculator for Mean, Median,
+            Mode, Quartiles, Deciles, Percentiles and Mean Deviation.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="/select-data" class="btn-primary">
+                Get Started
+            </a>
+
+            <a href="/about" class="btn-outline">
+                About Project
+            </a>
+        </div>
+
+    </div>
+
+    <div class="hero-illustration">
+
+        <div class="chart">
+            <div class="bar bar1"></div>
+            <div class="bar bar2"></div>
+            <div class="bar bar3"></div>
+            <div class="bar bar4"></div>
+            <div class="bar bar5"></div>
+        </div>
+
+        <div class="calculator">
+            <div class="calculator-screen"></div>
+            <div class="calculator-buttons">
+                <span>7</span><span>8</span><span>9</span>
+                <span>4</span><span>5</span><span>6</span>
+                <span>1</span><span>2</span><span>3</span>
+                <span>0</span><span>+</span><span>=</span>
+            </div>
+        </div>
+
+        <div class="curve">∿</div>
+
+    </div>
+
+</section>
+
+
+<section class="features">
+
+    <div class="feature-card">
+        <div class="feature-icon icon-blue">∑</div>
+        <h4>Mean</h4>
+        <p>Median & Mode</p>
+    </div>
+
+    <div class="feature-card">
+        <div class="feature-icon icon-orange">▤</div>
+        <h4>Quartiles</h4>
+        <p>Deciles & Percentiles</p>
+    </div>
+
+    <div class="feature-card">
+        <div class="feature-icon icon-purple">⌁</div>
+        <h4>Mean Deviation</h4>
+        <p>Statistical Analysis</p>
+    </div>
+
+</section>
+
+{% endblock %}
