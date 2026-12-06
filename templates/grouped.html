@@ -1,0 +1,219 @@
+
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="grouped-page">
+
+    <div class="grouped-heading">
+        <div>
+            <span class="page-label">STATISTICAL CALCULATOR</span>
+            <h1>Grouped Frequency Distribution</h1>
+            <p>Enter class intervals and frequencies to calculate statistical measures.</p>
+        </div>
+        <div class="heading-icon">∑</div>
+    </div>
+
+    <form method="POST" class="grouped-form">
+
+        <section class="grouped-section">
+            <div class="grouped-section-title">
+                <div class="section-number">01</div>
+                <div>
+                    <h2>Enter Class Intervals</h2>
+                    <p>Enter the lower boundary, upper boundary and frequency of each class.</p>
+                </div>
+            </div>
+
+            <div class="grouped-table">
+                <div class="grouped-table-header">
+                    <span>Sr. No.</span>
+                    <span>Lower Boundary</span>
+                    <span>Upper Boundary</span>
+                    <span>Frequency (f)</span>
+                </div>
+
+                {% for i in range(5) %}
+                <div class="grouped-table-row">
+                    <span class="row-number">{{ i + 1 }}</span>
+
+                    <input type="number" step="any"
+                           name="lower_limits" placeholder="Lower">
+
+                    <input type="number" step="any"
+                           name="upper_limits" placeholder="Upper">
+
+                    <input type="number" min="0" step="1"
+                           name="frequencies" placeholder="Frequency">
+                </div>
+                {% endfor %}
+            </div>
+
+            <div class="grouped-hint">
+                ⓘ Enter class boundaries directly, for example 0–10, 10–20, 20–30.
+                Leave unused rows empty.
+            </div>
+        </section>
+
+        <section class="grouped-section">
+            <div class="grouped-section-title">
+                <div class="section-number">02</div>
+                <div>
+                    <h2>Select Calculations</h2>
+                    <p>Choose the statistical measures you want to calculate.</p>
+                </div>
+            </div>
+
+            <div class="grouped-options">
+
+                <label class="grouped-option">
+                    <input type="checkbox" name="calculations" value="mean">
+                    <span class="option-symbol">x̄</span>
+                    <span><strong>Mean</strong><small>Arithmetic average</small></span>
+                </label>
+
+                <label class="grouped-option">
+                    <input type="checkbox" name="calculations" value="median">
+                    <span class="option-symbol">M</span>
+                    <span><strong>Median</strong><small>Middle value</small></span>
+                </label>
+
+                <label class="grouped-option">
+                    <input type="checkbox" name="calculations" value="mode">
+                    <span class="option-symbol">Mo</span>
+                    <span><strong>Mode</strong><small>Modal class value</small></span>
+                </label>
+
+                <label class="grouped-option">
+                    <input type="checkbox" name="calculations" value="quartiles">
+                    <span class="option-symbol">Q</span>
+                    <span><strong>Quartiles</strong><small>Four equal parts</small></span>
+                </label>
+
+                <label class="grouped-option">
+                    <input type="checkbox" name="calculations" value="deciles">
+                    <span class="option-symbol">D</span>
+                    <span><strong>Deciles</strong><small>Ten equal parts</small></span>
+                </label>
+
+                <label class="grouped-option">
+                    <input type="checkbox" name="calculations" value="percentiles">
+                    <span class="option-symbol">P</span>
+                    <span><strong>Percentiles</strong><small>Hundred equal parts</small></span>
+                </label>
+
+                <label class="grouped-option">
+                    <input type="checkbox" name="calculations" value="deviation">
+                    <span class="option-symbol">MD</span>
+                    <span><strong>Mean Deviation</strong><small>Average absolute deviation</small></span>
+                </label>
+
+                <label class="grouped-option">
+                    <input type="checkbox" name="calculations" value="coefficient">
+                    <span class="option-symbol">C</span>
+                    <span><strong>Coefficient of MD</strong><small>Relative dispersion</small></span>
+                </label>
+
+            </div>
+        </section>
+
+        <div class="grouped-actions">
+            <a href="/select-data" class="ug-back-btn">← Back</a>
+            <button type="submit" class="ug-calculate-btn">
+                Calculate Results →
+            </button>
+        </div>
+
+    </form>
+
+    {% if error %}
+    <div class="ug-error">{{ error }}</div>
+    {% endif %}
+
+    {% if results %}
+    <section class="ug-results">
+
+        <div class="ug-section-title">
+            <div class="section-number">03</div>
+            <div>
+                <h2>Frequency Distribution Table</h2>
+                <p>Class midpoints and cumulative frequencies.</p>
+            </div>
+        </div>
+
+        <div class="grouped-output-table">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Class Interval</th>
+                        <th>f</th>
+                        <th>x</th>
+                        <th>fx</th>
+                        <th>cf</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for item in grouped_table %}
+                    <tr>
+                        <td>{{ item.interval }}</td>
+                        <td>{{ item.f }}</td>
+                        <td>{{ item.x }}</td>
+                        <td>{{ item.fx }}</td>
+                        <td>{{ item.cf }}</td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <th>Total</th>
+                        <th>{{ total_f }}</th>
+                        <th>—</th>
+                        <th>{{ total_fx }}</th>
+                        <th>—</th>
+                    </tr>
+                </tfoot>
+            </table>
+        </div>
+
+        <div class="ug-section-title">
+            <div class="section-number">04</div>
+            <div>
+                <h2>Calculation Results</h2>
+                <p>Your calculated statistical measures.</p>
+            </div>
+        </div>
+
+        <div class="ug-result-grid">
+            {% for name, value in results.items() %}
+            <div class="ug-result-card">
+                <span>{{ name }}</span>
+                <strong>{{ value }}</strong>
+            </div>
+            {% endfor %}
+        </div>
+
+        <div class="ug-section-title ug-working-heading">
+            <div class="section-number">05</div>
+            <div>
+                <h2>Step-by-Step Solution</h2>
+                <p>Understand each formula and its calculation.</p>
+            </div>
+        </div>
+
+        {% for step in calculation_steps %}
+        <details class="ug-working-box">
+            <summary>{{ step.title }}</summary>
+            <div class="ug-formula">
+                <strong>Formula</strong>
+                <p>{{ step.formula }}</p>
+            </div>
+            <pre>{{ step.working }}</pre>
+        </details>
+        {% endfor %}
+
+    </section>
+    {% endif %}
+
+</div>
+
+{% endblock %}
