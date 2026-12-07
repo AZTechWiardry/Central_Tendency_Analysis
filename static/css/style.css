@@ -2125,8 +2125,3 @@ footer {
    @media (max-width: 480px): adds extra adjustments for small phones.
    These rules override earlier desktop styles only when the screen is narrow.
    ========================================= */
-
-/* Active navigation link */
-.nav-links a.active::after {
-    width: 100%;
-}
